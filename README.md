@@ -2,10 +2,14 @@
 
 A terminal music player for YouTube Music, built for keyboard-driven workflows.
 
-> **Status: no longer maintained.** I now use and recommend
-> [cliamp](https://github.com/bjarneo/cliamp), which plays YouTube Music among
-> many other sources. This repository stays up as-is, but it will get no new
-> features or fixes, and issues and PRs will not be reviewed.
+> **Status: no longer maintained.** I built ytmusic-tui because I couldn't
+> find a decent YouTube Music TUI that just worked on my setup. While trying
+> out nixarchy I came across [cliamp](https://github.com/bjarneo/cliamp), and
+> it now covers what I need, so I've stopped working on this project. The
+> repository stays up as-is, but it will get no new features or fixes.
+>
+> Radio and home recommendations are what set ytmusic-tui apart. If those are
+> what you like about it, please fork it, or wait for someone who does.
 
 ![Demo: home → play → search → queue → theme switcher](screenshots/out/demo.gif)
 
