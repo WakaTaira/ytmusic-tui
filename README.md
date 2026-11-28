@@ -2,12 +2,10 @@
 
 A terminal music player for YouTube Music, built for keyboard-driven workflows.
 
-> **Status:** Beta. Playback, search, library, history, lyrics, radio, likes,
-> MPRIS, theming, and custom keymaps are functional.
-
-> **Maintenance:** This is a hobby project, developed in bursts. Once it does
-> what I need, it may go quiet for stretches — issues and PRs are still
-> welcome, and reviews are best-effort.
+> **Status: no longer maintained.** I now use and recommend
+> [cliamp](https://github.com/bjarneo/cliamp), which plays YouTube Music among
+> many other sources. This repository stays up as-is, but it will get no new
+> features or fixes, and issues and PRs will not be reviewed.
 
 ![Demo: home → play → search → queue → theme switcher](screenshots/out/demo.gif)
 
